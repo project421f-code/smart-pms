@@ -1,0 +1,6 @@
+{
+  "name": "Smart-PMS Super-Lite",
+  "description": "Property Management System (Smart-PMS) with Google Sheets database and Google Apps Script integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
